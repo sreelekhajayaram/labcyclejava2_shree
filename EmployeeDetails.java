@@ -1,25 +1,33 @@
 /**
  * Task 2: Employee Parameterized Constructor
  * Input: Name: Rahul, Salary: 35000
- * Expected Output: Employee Name : Rahul Employee Salary : 35000.0
+ * Expected Output:
+ * Employee Name : Rahul
+ * Employee Salary : 35000.0
  */
-public class EmployeeDetails {
-    public static void main(String[] args) {
-        Employee emp = new Employee("Rahul", 35000.0);
-        emp.display();
-    }
-}
 
-class Employee {
+class Task2Employee {
+
     String name;
     double salary;
 
-    public Employee(String name, double salary) {
+    Task2Employee(String name, double salary) {
         this.name = name;
         this.salary = salary;
     }
 
-    public void display() {
-        System.out.println("Employee Name : " + name + " Employee Salary : " + salary);
+    void display() {
+        System.out.println("Employee Name : " + name);
+        System.out.println("Employee Salary : " + salary);
+    }
+}
+
+class EmployeeDetails {
+
+    public static void main(String[] args) {
+
+        Task2Employee emp = new Task2Employee("Rahul", 35000.0);
+
+        emp.display();
     }
 }
